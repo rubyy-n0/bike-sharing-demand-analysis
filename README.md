@@ -71,6 +71,32 @@ The Python analysis covers:
 
 The generated visualisations are available in `outputs/charts/eda/`.
 
+## Key Analytical Findings
+
+The analysis identified several patterns in bike-sharing demand:
+
+### 1. Customer Contribution
+- Registered customers contributed approximately 81.17% of total bike rentals.
+- Casual customers accounted for approximately 18.83%.
+
+### 2. Customer Usage Patterns
+- Registered customers demonstrated higher rental activity on weekdays.
+- Casual customer activity increased during weekends.
+- Registered customer rental activity peaked around 5 PM, while casual customer activity peaked around 2 PM.
+
+### 3. Environmental Factors
+- Temperature showed a moderate positive correlation with rental demand (r = 0.40).
+- Humidity showed a moderate negative correlation (r = -0.32).
+- Windspeed showed a very weak positive correlation (r = 0.09).
+
+### 4. Business Recommendations
+- Develop targeted weekend promotions to attract casual customers.
+- Introduce membership campaigns to encourage casual customers to become registered members.
+- Consider peak-hour bicycle availability when planning operational capacity.
+- Monitor weather conditions when forecasting rental demand.
+
+*Note: Correlation indicates association, not causation.*
+
 ## 7. Power BI Dashboard
 
 The project includes a three-page interactive dashboard.
@@ -170,7 +196,7 @@ This project demonstrates an end-to-end analytical workflow, including:
 - Interactive dashboard development using Power BI.
 - Organisation and documentation of analytical deliverables.
 
-
+## 11. Author
 HNIN SHWE YEE HTUN
-GitHub: https://github.com/rubyy-n0
+* GitHub: https://github.com/rubyy-n0
 
