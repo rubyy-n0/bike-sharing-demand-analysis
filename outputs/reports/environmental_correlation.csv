@@ -1,0 +1,5 @@
+,Environmental_Factor,Correlation_with_Rentals
+0,temp,0.4047722757786578
+1,atemp,0.4009293041266357
+2,windspeed,0.09323378392612537
+3,hum,-0.32291074082456017

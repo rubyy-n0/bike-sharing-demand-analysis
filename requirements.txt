@@ -1,0 +1,40 @@
+
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+ipykernel
+plotly
+statsmodels
+
+
+### Dataset Source and Attribution
+
+The dataset used in this project was obtained from the UCI Machine Learning Repository.
+
+**Dataset:** Bike Sharing Dataset
+
+**Original Author:** Hadi Fanaee-T
+
+**Source:** https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset
+
+**DOI:** https://doi.org/10.24432/C5W894
+
+**License:** Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+The dataset contains hourly and daily bike rental records from the Capital Bikeshare system between 2011 and 2012, together with corresponding weather and seasonal information.
+
+The original dataset is retained in the project's `data/raw/` directory, while the processed dataset is used for subsequent analysis.
+
+https://archive.ics.uci.edu/dataset/275/bike-sharing-dataset
+
+
+This is our first actual analytical section.
+
+We want to answer:
+1. How many bike rentals were recorded in total?
+2. What is the average rental demand per hour?
+3. What is the median hourly demand?
+4. What is the highest recorded hourly rental?
+5. How is rental demand distributed?

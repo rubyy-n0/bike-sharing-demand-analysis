@@ -1,0 +1,9 @@
+,weather_name,Average_Rentals,Total_Rentals,Casual_Rentals,Registered_Rentals,Number_of_Records,Weather_Label
+0,Clear / Partly Cloudy,204.8692718829405,2338173,40.545430649259615,164.3238412336809,11413,"Clear / Partly Cloudy
+(n=11413)"
+3,Mist / Cloudy,175.16549295774647,795952,29.595290492957748,145.57020246478874,4544,"Mist / Cloudy
+(n=4544)"
+2,Light Rain / Snow,111.57928118393235,158331,16.05567300916138,95.52360817477097,1419,"Light Rain / Snow
+(n=1419)"
+1,Heavy Rain / Snow,74.33333333333333,223,2.6666666666666665,71.66666666666667,3,"Heavy Rain / Snow
+(n=3)"
